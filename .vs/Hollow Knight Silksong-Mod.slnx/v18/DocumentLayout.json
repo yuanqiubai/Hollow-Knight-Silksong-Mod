@@ -1,0 +1,177 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Desktop\\Hollow Knight Silksong-Mod\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{279CDDC3-136F-5FD6-5D64-544F9970963F}|Hollow Knight Silksong-Mod\\Hollow Knight Silksong-Mod.csproj|c:\\users\\hp\\desktop\\hollow knight silksong-mod\\hollow knight silksong-mod\\wanderer\\enhancedwanderer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{279CDDC3-136F-5FD6-5D64-544F9970963F}|Hollow Knight Silksong-Mod\\Hollow Knight Silksong-Mod.csproj|solutionrelative:hollow knight silksong-mod\\wanderer\\enhancedwanderer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{279CDDC3-136F-5FD6-5D64-544F9970963F}|Hollow Knight Silksong-Mod\\Hollow Knight Silksong-Mod.csproj|c:\\users\\hp\\desktop\\hollow knight silksong-mod\\hollow knight silksong-mod\\mod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{279CDDC3-136F-5FD6-5D64-544F9970963F}|Hollow Knight Silksong-Mod\\Hollow Knight Silksong-Mod.csproj|solutionrelative:hollow knight silksong-mod\\mod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{279CDDC3-136F-5FD6-5D64-544F9970963F}|Hollow Knight Silksong-Mod\\Hollow Knight Silksong-Mod.csproj|c:\\users\\hp\\desktop\\hollow knight silksong-mod\\hollow knight silksong-mod\\toolmaster\\enhancedtoolmaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{279CDDC3-136F-5FD6-5D64-544F9970963F}|Hollow Knight Silksong-Mod\\Hollow Knight Silksong-Mod.csproj|solutionrelative:hollow knight silksong-mod\\toolmaster\\enhancedtoolmaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{279CDDC3-136F-5FD6-5D64-544F9970963F}|Hollow Knight Silksong-Mod\\Hollow Knight Silksong-Mod.csproj|c:\\users\\hp\\desktop\\hollow knight silksong-mod\\hollow knight silksong-mod\\wanderer\\wandererdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{279CDDC3-136F-5FD6-5D64-544F9970963F}|Hollow Knight Silksong-Mod\\Hollow Knight Silksong-Mod.csproj|solutionrelative:hollow knight silksong-mod\\wanderer\\wandererdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{279CDDC3-136F-5FD6-5D64-544F9970963F}|Hollow Knight Silksong-Mod\\Hollow Knight Silksong-Mod.csproj|c:\\users\\hp\\desktop\\hollow knight silksong-mod\\hollow knight silksong-mod\\wanderer\\wandererconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{279CDDC3-136F-5FD6-5D64-544F9970963F}|Hollow Knight Silksong-Mod\\Hollow Knight Silksong-Mod.csproj|solutionrelative:hollow knight silksong-mod\\wanderer\\wandererconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{279CDDC3-136F-5FD6-5D64-544F9970963F}|Hollow Knight Silksong-Mod\\Hollow Knight Silksong-Mod.csproj|c:\\users\\hp\\desktop\\hollow knight silksong-mod\\hollow knight silksong-mod\\toolmaster\\toolmasterconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{279CDDC3-136F-5FD6-5D64-544F9970963F}|Hollow Knight Silksong-Mod\\Hollow Knight Silksong-Mod.csproj|solutionrelative:hollow knight silksong-mod\\toolmaster\\toolmasterconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{279CDDC3-136F-5FD6-5D64-544F9970963F}|Hollow Knight Silksong-Mod\\Hollow Knight Silksong-Mod.csproj|c:\\users\\hp\\desktop\\hollow knight silksong-mod\\hollow knight silksong-mod\\toolmaster\\toolmasterdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{279CDDC3-136F-5FD6-5D64-544F9970963F}|Hollow Knight Silksong-Mod\\Hollow Knight Silksong-Mod.csproj|solutionrelative:hollow knight silksong-mod\\toolmaster\\toolmasterdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 521,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Mod.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\Hollow Knight Silksong-Mod\\Hollow Knight Silksong-Mod\\Mod.cs",
+              "RelativeDocumentMoniker": "Hollow Knight Silksong-Mod\\Mod.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\Hollow Knight Silksong-Mod\\Hollow Knight Silksong-Mod\\Mod.cs",
+              "RelativeToolTip": "Hollow Knight Silksong-Mod\\Mod.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAwwDcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T15:48:15.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WandererConfig.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\Hollow Knight Silksong-Mod\\Hollow Knight Silksong-Mod\\Wanderer\\WandererConfig.cs",
+              "RelativeDocumentMoniker": "Hollow Knight Silksong-Mod\\Wanderer\\WandererConfig.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\Hollow Knight Silksong-Mod\\Hollow Knight Silksong-Mod\\Wanderer\\WandererConfig.cs",
+              "RelativeToolTip": "Hollow Knight Silksong-Mod\\Wanderer\\WandererConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T11:05:01.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WandererData.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\Hollow Knight Silksong-Mod\\Hollow Knight Silksong-Mod\\Wanderer\\WandererData.cs",
+              "RelativeDocumentMoniker": "Hollow Knight Silksong-Mod\\Wanderer\\WandererData.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\Hollow Knight Silksong-Mod\\Hollow Knight Silksong-Mod\\Wanderer\\WandererData.cs",
+              "RelativeToolTip": "Hollow Knight Silksong-Mod\\Wanderer\\WandererData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T10:27:46.928Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 671,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EnhancedToolmaster.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\Hollow Knight Silksong-Mod\\Hollow Knight Silksong-Mod\\Toolmaster\\EnhancedToolmaster.cs",
+              "RelativeDocumentMoniker": "Hollow Knight Silksong-Mod\\Toolmaster\\EnhancedToolmaster.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\Hollow Knight Silksong-Mod\\Hollow Knight Silksong-Mod\\Toolmaster\\EnhancedToolmaster.cs",
+              "RelativeToolTip": "Hollow Knight Silksong-Mod\\Toolmaster\\EnhancedToolmaster.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T16:48:51.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EnhancedWanderer.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\Hollow Knight Silksong-Mod\\Hollow Knight Silksong-Mod\\Wanderer\\EnhancedWanderer.cs",
+              "RelativeDocumentMoniker": "Hollow Knight Silksong-Mod\\Wanderer\\EnhancedWanderer.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\Hollow Knight Silksong-Mod\\Hollow Knight Silksong-Mod\\Wanderer\\EnhancedWanderer.cs",
+              "RelativeToolTip": "Hollow Knight Silksong-Mod\\Wanderer\\EnhancedWanderer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T15:45:00.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ToolmasterConfig.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\Hollow Knight Silksong-Mod\\Hollow Knight Silksong-Mod\\Toolmaster\\ToolmasterConfig.cs",
+              "RelativeDocumentMoniker": "Hollow Knight Silksong-Mod\\Toolmaster\\ToolmasterConfig.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\Hollow Knight Silksong-Mod\\Hollow Knight Silksong-Mod\\Toolmaster\\ToolmasterConfig.cs",
+              "RelativeToolTip": "Hollow Knight Silksong-Mod\\Toolmaster\\ToolmasterConfig.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAwwAUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T17:40:31.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ToolmasterData.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\Hollow Knight Silksong-Mod\\Hollow Knight Silksong-Mod\\Toolmaster\\ToolmasterData.cs",
+              "RelativeDocumentMoniker": "Hollow Knight Silksong-Mod\\Toolmaster\\ToolmasterData.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\Hollow Knight Silksong-Mod\\Hollow Knight Silksong-Mod\\Toolmaster\\ToolmasterData.cs",
+              "RelativeToolTip": "Hollow Knight Silksong-Mod\\Toolmaster\\ToolmasterData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T17:47:17.017Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

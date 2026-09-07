@@ -1,0 +1,54 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<!-- 改为 net48 或 net472（不要用 net7.0） -->
+		<TargetFramework>net48</TargetFramework>
+		<RootNamespace>Hollow_Knight_Silksong_Mod</RootNamespace>
+		<ImplicitUsings>disable</ImplicitUsings>
+		<!-- 改为 disable -->
+		<Nullable>disable</Nullable>
+		<!-- 改为 disable -->
+		<LangVersion>9.0</LangVersion>
+		<!-- 限制 C# 版本 -->
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+	</ItemGroup>
+
+	<PropertyGroup>
+		<!-- 添加这些以解决程序集绑定问题 -->
+		<AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+		<GenerateBindingRedirectsOutputType>true</GenerateBindingRedirectsOutputType>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<Reference Include="0Harmony">
+			<HintPath>dll\0Harmony.dll</HintPath>
+			<Private>false</Private>
+		</Reference>
+		<Reference Include="Assembly-CSharp">
+			<HintPath>dll\Assembly-CSharp.dll</HintPath>
+			<Private>false</Private>
+		</Reference>
+		<Reference Include="BepInEx">
+			<HintPath>dll\BepInEx.dll</HintPath>
+			<Private>false</Private>
+		</Reference>
+		<Reference Include="Unity.InputSystem">
+		  <HintPath>_dll\Unity.InputSystem.dll</HintPath>
+		</Reference>
+		<Reference Include="UnityEngine">
+			<HintPath>dll\UnityEngine.dll</HintPath>
+			<Private>false</Private>
+		</Reference>
+		<Reference Include="UnityEngine.CoreModule">
+			<HintPath>dll\UnityEngine.CoreModule.dll</HintPath>
+			<Private>false</Private>
+		</Reference>
+		<Reference Include="UnityEngine.InputModule">
+		  <HintPath>_dll\UnityEngine.InputModule.dll</HintPath>
+		</Reference>
+	</ItemGroup>
+
+</Project>

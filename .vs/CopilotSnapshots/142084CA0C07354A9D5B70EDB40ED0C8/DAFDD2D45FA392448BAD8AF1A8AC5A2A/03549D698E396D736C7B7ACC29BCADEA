@@ -1,0 +1,70 @@
+﻿using BepInEx;
+using HarmonyLib;
+using Hollow_Knight_Silksong_Mod.Core.Config;
+using Hollow_Knight_Silksong_Mod.Core.Interfaces;
+using System.IO;
+using UnityEngine;
+using UnityEngine.InputSystem;
+using UnityEngine.Windows;
+
+namespace Hollow_Knight_Silksong_Mod.Core
+{
+    [BepInPlugin("yuanqiubai.critical_chance_plus", "丝之歌翻倍暴击率", "1.0.0")]
+    public class Mod : BaseUnityPlugin
+    {
+        private Harmony harmony;
+        private ModConfigManager configManager;  // 改这里
+        private ModConfig currentConfig;
+
+        private void Awake()
+        {
+            Debug.Log("提升暴击率 mod 已加载");
+
+            // 初始化配置系统
+            string configPath = Path.Combine(Paths.ConfigPath, "CriticalChancePlus.json");
+            IConfigProvider configProvider = new JsonConfigProvider(configPath);
+            configManager = ModConfigManager.Initialize(configProvider);  // 改这里
+
+            // 订阅配置变更
+            configManager.OnConfigChanged += OnConfigChanged;
+            currentConfig = configManager.GetConfig();
+
+            // 初始化 Harmony
+            harmony = new Harmony("yuanqiubai.critical_chance_plus");
+
+            // 传递配置获取函数到 EnhancedWanderer
+            EnhancedWanderer.SetConfigProvider(() => GetCurrentConfig());
+
+            harmony.PatchAll();
+
+            Debug.Log($"当前配置: 暴击倍率={currentConfig.CritChanceMultiplier}, 伤害倍率={currentConfig.CritDamageMultiplier}");
+        }
+
+        private void Update()
+        {
+            // 小键盘 + 键重新加载配置
+            if (Input.GetKeyDown(KeyCode.KeypadPlus))
+            {
+                Debug.Log("[Hotkey] 检测到重新加载配置请求");
+                configManager.ReloadConfig();
+            }
+        }
+
+        private void OnConfigChanged(ModConfig newConfig)
+        {
+            currentConfig = newConfig;
+            Debug.Log($"[Mod] 配置已更新: 暴击倍率={newConfig.CritChanceMultiplier}, 伤害倍率={newConfig.CritDamageMultiplier}");
+        }
+
+        private ModConfig GetCurrentConfig()
+        {
+            return currentConfig;
+        }
+
+        private void OnDestroy()
+        {
+            configManager?.Dispose();
+            harmony?.UnpatchSelf();
+        }
+    }
+}
