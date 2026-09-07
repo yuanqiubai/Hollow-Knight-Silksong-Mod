@@ -24,26 +24,26 @@
 
 	<ItemGroup>
 		<Reference Include="0Harmony">
-			<HintPath>dll\0Harmony.dll</HintPath>
+			<HintPath>_dll\0Harmony.dll</HintPath>
 			<Private>false</Private>
 		</Reference>
 		<Reference Include="Assembly-CSharp">
-			<HintPath>dll\Assembly-CSharp.dll</HintPath>
+			<HintPath>_dll\Assembly-CSharp.dll</HintPath>
 			<Private>false</Private>
 		</Reference>
 		<Reference Include="BepInEx">
-			<HintPath>dll\BepInEx.dll</HintPath>
+			<HintPath>_dll\BepInEx.dll</HintPath>
 			<Private>false</Private>
 		</Reference>
 		<Reference Include="Unity.InputSystem">
 		  <HintPath>_dll\Unity.InputSystem.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine">
-			<HintPath>dll\UnityEngine.dll</HintPath>
+			<HintPath>_dll\UnityEngine.dll</HintPath>
 			<Private>false</Private>
 		</Reference>
 		<Reference Include="UnityEngine.CoreModule">
-			<HintPath>dll\UnityEngine.CoreModule.dll</HintPath>
+			<HintPath>_dll\UnityEngine.CoreModule.dll</HintPath>
 			<Private>false</Private>
 		</Reference>
 		<Reference Include="UnityEngine.InputModule">
