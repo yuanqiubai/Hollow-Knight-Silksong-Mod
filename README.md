@@ -2,10 +2,6 @@
 
 基于 BepInEx 的《空洞骑士：丝之歌》MOD，用于增强「漫游者」(Wanderer) 的暴击属性，以及「工具大师」(Toolmaster) 的伤害与升级效果。
 
-## 环境
-
-需要安装 .NET 4.8 SDK 进行编译
-
 ## 功能
 
 通过 Harmony 修补 `Gameplay` 属性与 `PlayerData`，覆盖 / 放大相关数值。
