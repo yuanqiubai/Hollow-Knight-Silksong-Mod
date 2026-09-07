@@ -4,7 +4,3 @@ obj/
 
 # User-specific files
 *.user
-
-# Game / reference DLLs (do not commit copyrighted game files)
-_dll/
-dll/
